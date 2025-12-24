@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pepe's Piri Piri</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="theme-uk">
+
+<header>
+  <div class="brand">
+    <img src="images/logo.png" alt="Pepe's Piri Piri logo" class="brand-logo">
+    <h1>Pepe's Piri Piri</h1>
+  </div>
+
+  <select id="countrySelect" onchange="switchCountry()">
+    <option value="uk">UK</option>
+    <option value="india">India</option>
+    <option value="china">China</option>
+  </select>
+</header>
+
+<nav>
+  <ul>
+    <li onclick="showPage('home')">Home</li>
+    <li onclick="showPage('menu')">Menu</li>
+    <li onclick="showPage('about')">About</li>
+    <li onclick="showPage('contact')">Contact</li>
+  </ul>
+</nav>
+
+<main>
+  <!-- HOME -->
+<section id="home" class="page">
+  <h2 id="welcome"></h2>
+  <p id="tagline"></p>
+
+  <div class="hero-container">
+  <img id="hero-image" src="" alt="FastBite promotional banner" class="hero">
+</div>
+
+</section>
+
+  <!-- MENU -->
+  <section id="menuPage" class="page hidden">
+    <h2>Local Menu</h2>
+    <div id="menuCards" class="card-container"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="page hidden">
+    <h2>About Pepe's Piri Piri</h2>
+    <p>
+    Pepe's Piri Piri is a global fast-food brand focused on delivering quick, affordable,
+    and culturally relevant food experiences across international markets.
+  </p>
+
+  <p>
+    As Pepe's Piri Piri expands into regions such as the United Kingdom, India, and China,
+    the brand recognises the importance of adapting not only its menu but also its
+    digital presence to meet local consumer expectations.
+  </p>
+
+  <p>
+    This website demonstrates how Pepe's Piri Piri localises its digital experience through
+    regional language support, culturally responsive design, and market-specific
+    menu offerings, while maintaining a consistent global brand identity.
+  </p>
+
+  <p>
+    By combining international marketing principles with responsive web design,
+    Pepe's Piri Piri aims to create inclusive, accessible, and engaging digital touchpoints
+    for customers worldwide.
+  </p>
+  </section>
+
+  <!-- CONTACT -->
+<section id="contact" class="page hidden">
+  <h2>Contact Us</h2>
+
+  <p>
+    If you have questions about our menu, localisation strategy, or digital services,
+    please get in touch with Pepe's Piri Piri.
+  </p>
+
+  <p><strong>Email:</strong> pepesapp@pepes.co.uk</p>
+  <p><strong>Phone:</strong> +44 1923 711 854</p>
+  <p><strong>Head Office:</strong> London, United Kingdom</p>
+
+  <p>
+    Our regional teams in India and China ensure that local customer needs,
+    cultural preferences, and dietary requirements are carefully addressed.
+  </p>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <p><strong>Pepe's Piri Pirl</strong></p>
+    <p>Delivering fast, localised food experiences worldwide.</p>
+    <p>Operating across the UK, India, and China.</p>
+    <p class="copyright">© 2025 Pepe's Piri Piri. All rights reserved.</p>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
